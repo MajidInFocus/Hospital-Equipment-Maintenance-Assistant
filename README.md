@@ -6,7 +6,6 @@ It loads an equipment register from CSV, checks every item against a date you gi
 
 ![Java](https://img.shields.io/badge/Java-standard%20library%20only-ED8B00?logo=openjdk&logoColor=white)
 ![Interface](https://img.shields.io/badge/interface-command%20line-333333)
-![Curtin](https://img.shields.io/badge/Curtin%20University-COMP1007-1F3B5A)
 
 ## The catch
 
