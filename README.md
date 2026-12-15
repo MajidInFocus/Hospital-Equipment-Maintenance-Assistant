@@ -82,7 +82,7 @@ The log file keeps a record of the session:
 
 I wrote the pseudocode and UML before touching Java. How the program flows:
 
-<img src="docs/flowchart.png" alt="Flowchart of the program: load the CSV, then loop through the menu until Exit" width="450">
+<img src="flowchart.png" alt="Flowchart of the program: load the CSV, then loop through the menu until Exit" width="450">
 
 The class structure:
 
